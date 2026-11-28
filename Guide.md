@@ -81,4 +81,11 @@ aws --endpoint-url=https://127.0.0.1:9297 sts get-caller-identity
 **Expected account ID**
 
 # **000000000000**
+<!-- make sur the audits works well and good  -->
+chmod +x audit-aws-emulator.sh
+./audit-aws-emulator.sh
 
+<!-- Cost management -->
+Cost management is not implimented yet ?
+
+bash lifecycle-test.sh

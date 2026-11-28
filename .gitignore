@@ -1,0 +1,20 @@
+# Generated audit reports (created by lifecycle-test.sh)
+comprehensive-audit-*.txt
+comprehensive-audit-*.csv
+comprehensive-audit-*.json
+
+# Optional: if you ever set AUDIT_DIR to a reports folder
+audit/
+reports/
+
+# Local emulator credentials, certs and secrets (never commit these)
+*.pem
+*.key
+.env
+.env.*
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.log
